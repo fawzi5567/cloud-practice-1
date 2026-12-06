@@ -52,6 +52,11 @@ button:hover {
     font-weight: bold;
 }
 
+#models {
+  font-style: italic;
+  color: #555;
+}
+
 footer {
     text-align: center;
     padding: 20px;
