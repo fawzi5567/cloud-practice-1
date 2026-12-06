@@ -63,3 +63,15 @@ footer {
     background: #24292f;
     color: white;
 }
+
+.cloud-list {
+  background-color: #eef6ff;
+  border: 1px solid #7aa7d9;
+  border-radius: 8px;
+  padding: 18px 22px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+.cloud-list h2 {
+  color: #1d4e89;
+}
